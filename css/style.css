@@ -1,0 +1,630 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #263238;
+    background-color: #FFFFFF;
+}
+
+.container {
+    max-width: 1600px;
+    padding: 0 clamp(2rem, 6vw, 8rem);
+    margin: 0 auto;
+}
+
+.header {
+    position: fixed;
+    width: 100%;
+    background-color: #FFFFFF;
+    top: 0;
+}
+
+.header__container {
+    height: 11rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__logo:hover {
+    cursor: pointer;
+}
+
+.menu__list {
+    list-style-type: none;
+    display: flex;
+    gap: clamp(1rem, 3vw, 3rem);
+}
+
+.menu__link {
+    text-decoration: none;
+    color: #263238;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.menu__link {
+    color: #263238;
+}
+
+.menu__link:hover {
+    text-decoration: underline;
+    color: #8F95A5;
+    cursor: pointer;
+}
+
+.menu__link:active {
+    color: #A50034;
+    text-decoration: none;
+}
+
+.header__btn {
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 36px;
+    color: #000000;
+    width: 9em;
+    height: 3em;
+    border: 2px solid #263238;
+    border-radius: 5px;
+    background-color: white;
+}
+
+.header__btn:hover {
+    background-color: #A50034;
+    border-color: #A50034;
+    color: whitesmoke;
+    cursor: pointer;
+}
+
+.header__burger {
+    display: none;
+    font-size: 24px;
+    font-weight: 600;
+    width: 3em;
+    height: 2.5em;
+    border: 3px solid #263238;
+    border-radius: 5px;
+    background-color: white;
+}
+
+.header__burger:hover {
+    border-color: #A50034;
+    color: #A50034;
+    cursor: pointer;
+}
+
+.hero__content {
+    max-width: 536px;
+}
+
+.hero__container {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+    margin-top: 11rem;
+}
+
+.hero__media {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-grow: 1;
+}
+
+.hero__image {
+    display: block;
+    width: 80%;
+    height: auto;
+}
+
+.hero__title {
+    font-weight: 600;
+    font-size: 64px;
+    line-height: 80px;
+    color: #000000;
+}
+
+.hero__text {
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 36px;
+    color: #8F95A5;
+    margin-top: 40px;
+}
+
+.hero__btn {
+    margin-top: 1.7em;
+    margin-bottom: 1.2em;
+    font-weight: 400;
+    font-size: 36px;
+    line-height: 54px;
+    color: #FFFFFF;
+    width: 12.15em;
+    height: 3.3em;
+    background: #263238;
+    border-radius: 15px;
+    border: 2px solid #263238;
+
+}
+
+.hero__btn:hover {
+    color: whitesmoke;
+    background-color: #A50034;
+    border-color: #A50034;
+    cursor: pointer;
+}
+
+
+.skills__title,
+.pricing__title {
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 80px;
+    color: #000000;
+    height: 7em;
+    padding: 3.5em 0;
+    text-align: center;
+}
+
+.skills__content {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 2.25rem;
+}
+
+.skill {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    background-color: #F5F5F5;
+    border-radius: 10px;
+    padding: 2rem;
+}
+
+.skill__media {
+    max-height: 256px;
+    margin: auto;
+}
+
+.skill__image {
+    height: 100%;
+}
+
+.skill__title {
+    font-weight: 600;
+    font-size: 30px;
+    line-height: 80px;
+}
+
+.skill__text {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: #8F95A5;
+    margin-bottom: 2rem;
+}
+
+.skill__btn {
+    width: 218px;
+    height: 60px;
+    background: #263238;
+    border-radius: 5px;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 30px;
+    color: #FFFFFF;
+}
+
+.skill__btn:hover {
+    background: #FF6F6F;
+    cursor: pointer;
+    border-color: #FF6F6F;
+}
+
+.about-us__container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    padding-top: 11rem;
+}
+
+.about-us__content {
+    max-width: 635px;
+}
+
+.about-us__title,
+.contact-us__title {
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 80px;
+    color: #000000;
+    padding-bottom: 1em;
+}
+
+.about-us__text {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    color: #8F95A5;
+}
+
+.about-us__media {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-grow: 1;
+}
+
+.about-us__image {
+    width: 80%;
+}
+
+.pricing__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(280px, 1fr));
+    gap: 2rem;
+    align-items: stretch;
+}
+
+.pricing__card {
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    gap: 2rem;
+}
+
+.pricing__title {
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 80px;
+    color: #000000;
+}
+
+.pricing__media {
+    height: 300px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.pricing__image {
+    height: 100%;
+}
+
+.pricing__subtitle {
+    font-weight: 600;
+    font-size: 30px;
+    line-height: 48px;
+}
+
+.pricing__text {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    color: #8F95A5;
+}
+
+.pricing__info {
+    flex-grow: 1;
+}
+
+.pricing__btn {
+    width: 240px;
+    height: 45px;
+    background: #EEEEEE;
+    border: none;
+    border-radius: 5px;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 27px;
+    color: #546269;
+}
+
+.pricing__btn:hover {
+    box-shadow: 0 0 15px #FF6F6F;
+    background-color: #FFFFFF;
+    cursor: pointer;
+}
+
+.pricing__btn:hover .pricing__text-big {
+    color: #A50034;
+}
+
+.pricing__text-big {
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 45px;
+}
+
+.contact-us__container {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 7rem;
+}
+
+.contact-us__media {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 7.5rem;
+    margin-bottom: 7rem;
+}
+
+.contact-us__image {
+    height: 100%;
+}
+
+.contact-us__content {
+    max-width: 776px;
+}
+
+.contact-us__text {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    color: #8F95A5;
+    margin-bottom: 2rem;
+}
+
+
+
+.contact-us__email {
+    width: 450px;
+    height: 80px;
+    border: 1px solid #8F95A5;
+    border-radius: 10px;
+    padding: 30px;
+    margin-right: 12px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: #8F95A5;
+    margin-top: 1rem;
+}
+
+.contact-us__btn {
+    width: 264px;
+    height: 80px;
+    left: 1152px;
+    top: 3407px;
+    background: #263238;
+    border: 2px solid #263238;
+    border-radius: 10px;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 30px;
+    color: #FFFFFF;
+    margin-top: 1rem;
+}
+
+.contact-us__btn:hover {
+    background-color: #A50034;
+    border-color: #A50034;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+.contact-us__email:focus {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 30px;
+    color: #263238;
+}
+
+.footer {
+    width: 100%;
+}
+
+section {
+    width: 100%;
+}
+
+.footer__content {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+    height: 100%;
+    border-top: 1px solid #C4C4C4;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer__list {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+}
+
+.footer__link {
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 36px;
+    color: #8F95A5;
+    text-decoration: none;
+}
+
+.footer__link:hover {
+    text-decoration: underline;
+    color: #546269;
+    cursor: pointer;
+}
+
+.footer__item {
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 36px;
+    color: #8F95A5;
+    display: inline;
+}
+
+@media (max-width: 1200px) {
+
+    html {
+        font-size: 15px;
+    }
+
+    .hero__title {
+        font-size: 48px;
+        line-height: 60px;
+    }
+
+    .hero__text {
+        font-size: 20px;
+    }
+
+    .skills__content {
+        flex-wrap: wrap;
+    }
+
+    .skill {
+        flex: 0 1 47%;
+    }
+
+    .pricing__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 992px) {
+    .menu__link {
+        font-size: 18px;
+    }
+
+    .hero__container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .hero__content {
+        max-width: 100%;
+    }
+
+    .hero__media {
+        margin-top: 3rem;
+    }
+
+    .about-us__container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .contact-us__container {
+        flex-direction: column;
+        gap: 3rem;
+        text-align: center;
+    }
+
+    .pricing__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer__container {
+        flex-direction: column;
+        gap: 1.5rem;
+        text-align: center;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .header__btn {
+        display: none;
+    }
+
+    .menu__list {
+        display: none;
+    }
+
+    .header__burger {
+        display: block;
+    }
+
+    .hero__title {
+        font-size: 36px;
+        line-height: 46px;
+    }
+
+    .hero__btn {
+        font-size: 24px;
+    }
+
+    .skills__content {
+        flex-direction: column;
+    }
+
+    .skill {
+        width: 100%;
+    }
+
+    .pricing__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-us__email {
+        width: 100%;
+        margin-bottom: 1rem;
+    }
+
+    .contact-us__btn {
+        margin-bottom: 2em;
+    }
+
+    .footer__list {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+}
+
+@media (max-width: 500px) {
+
+    html {
+        font-size: 14px;
+    }
+
+    .hero__title {
+        font-size: 28px;
+        line-height: 36px;
+    }
+
+    .skills__title,
+    .pricing__title,
+    .about-us__title,
+    .contact-us__title {
+        font-size: 28px;
+        line-height: 36px;
+        margin-top: 5rem;        
+    }
+
+    .contact-us__email,
+    .contact-us__btn {
+        height: 60px;
+    }
+
+    .pricing__btn {
+        width: 100%;
+    }
+
+    .hero__media,
+    .about-us__media,
+    .contact-us__media {
+        display: none;
+    }
+}
